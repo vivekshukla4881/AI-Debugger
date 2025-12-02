@@ -1,0 +1,5 @@
+pytest
+gitpython
+pygithub
+requests
+PyYAML

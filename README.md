@@ -1,2 +1,7 @@
-# AI-Debugger
-The AI Debugger automatically monitors code repositories, runs tests on each push, detects failing cases, suggests or applies fixes, and creates pull requests with clear explanations—streamlining debugging and improving code quality.
+# Automated Bug-Fixing Agent
+
+This tool acts like an automated engineering partner that:
+- Runs your tests
+- Detects failures
+- Suggests patch improvements using SmartCodeAssistant
+- Applies patches automatically
